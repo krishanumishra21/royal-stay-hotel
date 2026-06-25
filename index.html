@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Stay Palace Hotel | Experience Grand Heritage & Luxury</title>
+    <meta name="description" content="Welcome to Royal Stay Palace Hotel. Experience traditional Indian hospitality, royal heritage luxury, and exquisite comfort. Book your heritage chambers today.">
+    <meta name="keywords" content="luxury palace hotel, royal heritage, Indian hospitality, boutique palace, Udaipur hotel, heritage suite, ayurvedic spa">
+    <meta name="author" content="Royal Stay Palace Hotel">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Flower Petal Container -->
+    <div class="petal-container" id="petalContainer" aria-hidden="true"></div>
+
+    <!-- Top Utility Bar -->
+    <div class="top-bar" id="topBar">
+        <div class="container top-bar-container">
+            <div class="top-bar-left">
+                <span><i class="fa-solid fa-phone"></i> +91 (1800) 555-019</span>
+                <span class="d-none-sm"><i class="fa-solid fa-envelope"></i> concierge@royalstaypalace.com</span>
+            </div>
+            <div class="top-bar-right">
+                <span><i class="fa-solid fa-location-dot"></i> Udaipur, Rajasthan</span>
+                <div class="top-bar-socials">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon-box">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <div class="logo-text-box">
+                    <span class="logo-main">ROYAL STAY</span>
+                    <span class="logo-sub">PALACE HOTEL</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">Our Heritage</a></li>
+                    <li><a href="#experiences" class="nav-link">Experiences</a></li>
+                    <li><a href="#rooms" class="nav-link">Chambers</a></li>
+                    <li><a href="#amenities" class="nav-link">Darbar</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link d-none-md">Contact</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#contact" class="btn btn-gold btn-sm">Request Booking</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-gold btn-sm d-none-md">Request Booking</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal">
+                    <span class="hero-tagline-badge"><i class="fa-solid fa-crown"></i> The Darbar of Hospitality</span>
+                    <h1 class="hero-title">Royal Stay Palace</h1>
+                    <p class="hero-subtitle">Experience Royal Heritage & Warmth</p>
+                    <div class="hero-actions">
+                        <a href="#rooms" class="btn btn-gold">Reserve Chamber</a>
+                        <a href="tel:+911800555019" class="btn btn-outline">Connect Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Booking Bar -->
+            <div class="booking-bar-wrapper container scroll-reveal">
+                <form class="booking-bar" id="bookingForm">
+                    <div class="booking-input-group">
+                        <label for="check-in"><i class="fa-solid fa-calendar-import"></i> Arrival Date</label>
+                        <input type="date" id="check-in" required min="2026-06-24">
+                    </div>
+                    <div class="booking-input-group">
+                        <label for="check-out"><i class="fa-solid fa-calendar-export"></i> Departure Date</label>
+                        <input type="date" id="check-out" required min="2026-06-25">
+                    </div>
+                    <div class="booking-input-group">
+                        <label for="guests"><i class="fa-solid fa-user-group"></i> Royal Guests</label>
+                        <select id="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">Royal Family (5+)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-booking">Check Chambers</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about section-padding" id="about">
+            <div class="container about-container">
+                <div class="about-content scroll-reveal">
+                    <span class="section-badge">Atithi Devo Bhava</span>
+                    <h2 class="section-title">A Heritage of Indian Grandeur & Devoted Hospitality</h2>
+                    <p class="about-text">
+                        Welcome to a sanctuary where ancient heritage meets modern luxury. Royal Stay Palace is a carefully preserved historic estate reflecting the majestic architecture of Rajasthani royals. Here, we embrace the timeless Indian philosophy of *Atithi Devo Bhava*—treating every guest with the highest honor and devotion.
+                    </p>
+                    <p class="about-text">
+                        Adorned with hand-carved pillars, marble fountains, and traditional frescoes, our palace offers an immersive journey into India's opulent past. Our dedicated staff is trained in royal court traditions, ensuring you experience unmatched warmth, absolute comfort, and exceptional service at a price that makes luxury accessible to all.
+                    </p>
+                    
+                    <!-- Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Royal Chambers</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">5 ★</span>
+                            <span class="stat-label">Heritage Rating</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Culinary Awards</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-images scroll-reveal">
+                    <div class="about-image-collage">
+                        <div class="about-img-wrapper main-img">
+                            <img src="assets/room-premium.png" alt="Royal Palace Chamber Suite" loading="lazy">
+                        </div>
+                        <div class="about-img-wrapper secondary-img">
+                            <img src="assets/gallery-restaurant.png" alt="Royal Shahi Dinner Table" loading="lazy">
+                        </div>
+                        <div class="collage-decorator"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Palace Experiences Section (Interactive Tab Component) -->
+        <section class="experiences section-padding bg-light" id="experiences">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Palace Activities</span>
+                    <h2 class="section-title">Immersive Royal Experiences</h2>
+                    <p class="section-subtitle">Delve into the vibrant colors, spiritual sounds, and culinary masterworks of our traditional heritage.</p>
+                </div>
+                
+                <!-- Tab Controls -->
+                <div class="experience-tabs scroll-reveal">
+                    <button class="tab-btn active" data-target="royal-welcome">
+                        <i class="fa-solid fa-flower"></i> Royal Welcome
+                    </button>
+                    <button class="tab-btn" data-target="shahi-feast">
+                        <i class="fa-solid fa-utensils"></i> Shahi Feast
+                    </button>
+                    <button class="tab-btn" data-target="folk-art">
+                        <i class="fa-solid fa-music"></i> Folk Performances
+                    </button>
+                    <button class="tab-btn" data-target="heritage-walk">
+                        <i class="fa-solid fa-gopuram"></i> Heritage Walk
+                    </button>
+                </div>
+                
+                <!-- Tab Contents -->
+                <div class="experience-contents scroll-reveal">
+                    <!-- Tab 1: Welcome -->
+                    <div class="tab-content active" id="royal-welcome">
+                        <div class="experience-card">
+                            <div class="experience-info">
+                                <span class="experience-subtitle-badge">Traditional Aarti & Tika</span>
+                                <h3 class="experience-card-title">A Welcoming Fit for Kings</h3>
+                                <p class="experience-desc">
+                                    Your journey starts with a traditional *Aarti* (welcoming flame ceremony), where our hosts apply a traditional *Tika* (vermilion welcome mark) to your forehead, followed by the draping of fresh, fragrant marigold garlands. Sip on refreshing spiced rose water as local musicians perform a welcome raga in the courtyard.
+                                </p>
+                                <ul class="experience-features">
+                                    <li><i class="fa-solid fa-check"></i> Traditional Aarti Ceremony</li>
+                                    <li><i class="fa-solid fa-check"></i> Fresh Marigold Garlands</li>
+                                    <li><i class="fa-solid fa-check"></i> Traditional Spiced Welcome Drink</li>
+                                </ul>
+                            </div>
+                            <div class="experience-img-container">
+                                <img src="assets/gallery-spa.png" alt="Ayurvedic Marigold Welcome Ceremony" class="experience-img" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Shahi Feast -->
+                    <div class="tab-content" id="shahi-feast">
+                        <div class="experience-card">
+                            <div class="experience-info">
+                                <span class="experience-subtitle-badge">Royal Gastronomy</span>
+                                <h3 class="experience-card-title">The Royal Shahi Thali</h3>
+                                <p class="experience-desc">
+                                    Embark on a culinary journey through the royal kitchens of India. Served in large, ornate gold or silver platters (*thalis*), our multi-course meals feature recipes passed down through generations of royal chefs. Savor aromatic biryanis, slow-cooked curries, and rich cardamom desserts.
+                                </p>
+                                <ul class="experience-features">
+                                    <li><i class="fa-solid fa-check"></i> Authentic Multi-course Royal Thali</li>
+                                    <li><i class="fa-solid fa-check"></i> Live Classical Sitar Accompaniment</li>
+                                    <li><i class="fa-solid fa-check"></i> Curated Premium Organic Ingredients</li>
+                                </ul>
+                            </div>
+                            <div class="experience-img-container">
+                                <img src="assets/gallery-restaurant.png" alt="Royal Shahi Dinner" class="experience-img" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: Folk Art -->
+                    <div class="tab-content" id="folk-art">
+                        <div class="experience-card">
+                            <div class="experience-info">
+                                <span class="experience-subtitle-badge">Evening Festivities</span>
+                                <h3 class="experience-card-title">Folk Dances & Sitar Ragas</h3>
+                                <p class="experience-desc">
+                                    As the sun sets, our central courtyard comes alive with fire, color, and music. Witness spectacular Rajasthani folk dances (such as *Ghoomar* and *Chari* dance) performed under the starry sky, accompanied by the hypnotic rhythms of the *dholak* and the ethereal strains of the *sitar*.
+                                </p>
+                                <ul class="experience-features">
+                                    <li><i class="fa-solid fa-check"></i> Daily Sundown Performances</li>
+                                    <li><i class="fa-solid fa-check"></i> Traditional Fire and Folk Dancers</li>
+                                    <li><i class="fa-solid fa-check"></i> Interactive Folk Instrument Sessions</li>
+                                </ul>
+                            </div>
+                            <div class="experience-img-container">
+                                <img src="assets/gallery-lounge.png" alt="Royal Courtyard Performance" class="experience-img" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 4: Heritage Walk -->
+                    <div class="tab-content" id="heritage-walk">
+                        <div class="experience-card">
+                            <div class="experience-info">
+                                <span class="experience-subtitle-badge">Guided Palace Tour</span>
+                                <h3 class="experience-card-title">Tales of the Maharajas</h3>
+                                <p class="experience-desc">
+                                    Join our local historian on a fascinating guided walk through the palace corridors. Discover the stories behind our ancient wall frescoes, hear legends of the Maharajas who once walked these halls, and marvel at the ingenious traditional cooling architecture and historic stepwells.
+                                </p>
+                                <ul class="experience-features">
+                                    <li><i class="fa-solid fa-check"></i> Private Palace Historian Guide</li>
+                                    <li><i class="fa-solid fa-check"></i> Explore Ancient Domes & Towers</li>
+                                    <li><i class="fa-solid fa-check"></i> Exclusive Royal Photo Opportunities</li>
+                                </ul>
+                            </div>
+                            <div class="experience-img-container">
+                                <img src="assets/hero-bg.png" alt="Heritage Palace Architecture" class="experience-img" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms/Chambers Section -->
+        <section class="rooms section-padding" id="rooms">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Accommodations</span>
+                    <h2 class="section-title">Our Royal Chambers & Suites</h2>
+                    <p class="section-subtitle">Retreat into absolute grandeur. Each chamber features traditional Indian wood carving, premium silk furnishings, and luxury modern comforts.</p>
+                </div>
+                
+                <div class="rooms-grid">
+                    <!-- Deluxe Chamber -->
+                    <div class="room-card scroll-reveal">
+                        <div class="room-img-container">
+                            <img src="assets/room-deluxe.png" alt="Deluxe Chamber" class="room-img" loading="lazy">
+                            <div class="room-price-badge">₹ 14,999 <span>/ Night</span></div>
+                        </div>
+                        <div class="room-details">
+                            <h3 class="room-title">Deluxe Chamber</h3>
+                            <p class="room-description">An elegant sanctuary containing hand-carved mahogany furniture, beautiful block-printed linens, and modern premium facilities.</p>
+                            <div class="room-specs">
+                                <span><i class="fa-solid fa-maximize"></i> 380 sq ft</span>
+                                <span><i class="fa-solid fa-bed"></i> Royal Bed</span>
+                                <span><i class="fa-solid fa-user-group"></i> Up to 2 Guests</span>
+                            </div>
+                            <ul class="room-features">
+                                <li><i class="fa-solid fa-check"></i> High-speed Free WiFi</li>
+                                <li><i class="fa-solid fa-check"></i> Welcome Organic Refreshments</li>
+                                <li><i class="fa-solid fa-check"></i> Copper Water Carafe</li>
+                                <li><i class="fa-solid fa-check"></i> Private Balcony overlooking Gardens</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-gold btn-full mt-auto">Reserve Chamber</a>
+                        </div>
+                    </div>
+
+                    <!-- Heritage Suite -->
+                    <div class="room-card scroll-reveal">
+                        <div class="room-img-container">
+                            <img src="assets/room-premium.png" alt="Heritage Suite" class="room-img" loading="lazy">
+                            <div class="room-price-badge">₹ 24,999 <span>/ Night</span></div>
+                        </div>
+                        <div class="room-details">
+                            <h3 class="room-title">Heritage Suite</h3>
+                            <p class="room-description">Expansive luxury featuring grand sandstone arches, a private daybed lounge, and gorgeous panoramic views of the lake palace.</p>
+                            <div class="room-specs">
+                                <span><i class="fa-solid fa-maximize"></i> 550 sq ft</span>
+                                <span><i class="fa-solid fa-bed"></i> Emperor Super King</span>
+                                <span><i class="fa-solid fa-user-group"></i> Up to 2 Guests</span>
+                            </div>
+                            <ul class="room-features">
+                                <li><i class="fa-solid fa-check"></i> Private Courtyard Access</li>
+                                <li><i class="fa-solid fa-check"></i> Complimentary Valet Parking</li>
+                                <li><i class="fa-solid fa-check"></i> Ornate Marble Bathroom & Tub</li>
+                                <li><i class="fa-solid fa-check"></i> Heritage Tea & Coffee Selection</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-gold btn-full mt-auto">Reserve Chamber</a>
+                        </div>
+                    </div>
+
+                    <!-- Maharani Suite -->
+                    <div class="room-card scroll-reveal">
+                        <div class="room-img-container">
+                            <img src="assets/room-family.png" alt="Maharani Suite" class="room-img" loading="lazy">
+                            <div class="room-price-badge">₹ 39,999 <span>/ Night</span></div>
+                        </div>
+                        <div class="room-details">
+                            <h3 class="room-title">Maharani Suite</h3>
+                            <p class="room-description">The pinnacle of palace grandeur. Offers traditional *jharokha* window seating, two bedrooms, private jacuzzi, and butler service.</p>
+                            <div class="room-specs">
+                                <span><i class="fa-solid fa-maximize"></i> 850 sq ft</span>
+                                <span><i class="fa-solid fa-bed"></i> King + 2 Twin Beds</span>
+                                <span><i class="fa-solid fa-user-group"></i> Up to 4 Guests</span>
+                            </div>
+                            <ul class="room-features">
+                                <li><i class="fa-solid fa-check"></i> Personal 24/7 Butler Service</li>
+                                <li><i class="fa-solid fa-check"></i> Private In-room Jacuzzi</li>
+                                <li><i class="fa-solid fa-check"></i> Compl. Organic Ayurvedic Kit</li>
+                                <li><i class="fa-solid fa-check"></i> VIP Access to Folk Evenings</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-gold btn-full mt-auto">Reserve Chamber</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section (The Darbar of Services) -->
+        <section class="amenities section-padding bg-light" id="amenities">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Palace Facilities</span>
+                    <h2 class="section-title">The Darbar of Royal Comfort</h2>
+                    <p class="section-subtitle">Indulge in a curated collection of world-class facilities and traditional hospitality services designed for your peaceful relaxation.</p>
+                </div>
+                
+                <div class="amenities-grid">
+                    <!-- WiFi -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-wifi"></i></div>
+                        <h3 class="amenity-title">Free High-Speed WiFi</h3>
+                        <p class="amenity-description">Stay effortlessly connected with complimentary high-speed fiber internet, accessible in all rooms and public gardens.</p>
+                    </div>
+
+                    <!-- Parking -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-square-parking"></i></div>
+                        <h3 class="amenity-title">Secure Valet Parking</h3>
+                        <p class="amenity-description">Experience hassle-free arrivals with our complimentary round-the-clock secured parking and professional valet attendants.</p>
+                    </div>
+
+                    <!-- Restaurant -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-utensils"></i></div>
+                        <h3 class="amenity-title">Maharaja Dining Room</h3>
+                        <p class="amenity-description">Savor gourmet traditional and global delicacies prepared by award-winning chefs in our grand dining hall.</p>
+                    </div>
+
+                    <!-- Room Service -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-bell-concierge"></i></div>
+                        <h3 class="amenity-title">24/7 Royal Room Service</h3>
+                        <p class="amenity-description">Enjoy swift, personalized in-room dining services, bringing the kitchen's finest recipes straight to your chamber.</p>
+                    </div>
+
+                    <!-- AC -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-snowflake"></i></div>
+                        <h3 class="amenity-title">Smart Climate Control</h3>
+                        <p class="amenity-description">Each historic room is fitted with advanced quiet-tech cooling and heating controls for perfect comfort.</p>
+                    </div>
+
+                    <!-- Reception -->
+                    <div class="amenity-card scroll-reveal">
+                        <div class="amenity-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <h3 class="amenity-title">24/7 Palace Concierge</h3>
+                        <p class="amenity-description">Our highly trained hospitality hosts are standing by to arrange tours, activities, and private requests at any hour.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Visual Tour</span>
+                    <h2 class="section-title">Explore Our Royal Estate</h2>
+                    <p class="section-subtitle">Take a virtual walk through our traditional stepwell pools, Ayurvedic wellness spas, and majestic dining pavilions.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Item 1 -->
+                    <div class="gallery-item scroll-reveal" data-src="assets/gallery-pool.png">
+                        <img src="assets/gallery-pool.png" alt="Marble Stepwell Pool" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <h3 class="gallery-caption-title">Stepwell Pool</h3>
+                            <p class="gallery-caption-desc">Ornate marble swimming pool with floating rose and marigold petals.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="gallery-item scroll-reveal" data-src="assets/gallery-spa.png">
+                        <img src="assets/gallery-spa.png" alt="Ayurvedic Wellness Spa" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <h3 class="gallery-caption-title">Ayurvedic Spa</h3>
+                            <p class="gallery-caption-desc">Restorative traditional treatments, herbal oils, and zen therapy chambers.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="gallery-item scroll-reveal" data-src="assets/gallery-restaurant.png">
+                        <img src="assets/gallery-restaurant.png" alt="Maharaja Dining Hall" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <h3 class="gallery-caption-title">Maharaja Dining</h3>
+                            <p class="gallery-caption-desc">An authentic Shahi Thali feast served on ornate golden platters.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="gallery-item scroll-reveal" data-src="assets/gallery-lounge.png">
+                        <img src="assets/gallery-lounge.png" alt="Imperial Lounge Bar" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <h3 class="gallery-caption-title">Imperial Lounge</h3>
+                            <p class="gallery-caption-desc">A regal bar decorated with traditional Indian frescoes and velvet couches.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section (Dynamic Slider layout) -->
+        <section class="testimonials section-padding bg-light" id="testimonials">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Guest Experiences</span>
+                    <h2 class="section-title">Words of Our Esteemed Guests</h2>
+                    <p class="section-subtitle">We take immense pride in creating memories. Read verified testimonials from travelers around the globe.</p>
+                </div>
+                
+                <!-- Dynamic Testimonial Carousel -->
+                <div class="testimonial-carousel-container scroll-reveal">
+                    <div class="testimonial-slider" id="testimonialSlider">
+                        
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Staying here was like stepping into a royal dream. The Aarti and marigold welcome ceremony was extremely touching. Our Heritage Suite had grand stone arches and overlooked a gorgeous lake. The staff treated us with such deep warmth—truly *Atithi Devo Bhava* in practice!"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4 class="author-name">Devendra Rathore</h4>
+                                    <p class="author-title">Heritage Enthusiast, Jaipur</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "The Maharani Suite was breathtakingly beautiful. The traditional jharokha seating was our favorite spot to sip cardamom tea. The evening Rajasthani folk dances in the courtyard were captivating, and the Shahi Thali feast was absolutely delicious."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4 class="author-name">Clara Mendonca</h4>
+                                    <p class="author-title">Luxury Travel Blogger, Portugal</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "The Ayurvedic spa treatments here are legendary. The serene, candlelit herbal massage completely rejuvenated me. The level of personal service, the beautiful carved pillars, and the quiet comfort make this palace an absolute gem."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h4 class="author-name">Hiroshi Tanaka</h4>
+                                    <p class="author-title">Corporate Guest, Japan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-dots" id="carouselDots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal text-center">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Connect With the Palace</h2>
+                    <p class="section-subtitle">Planning a royal stay, family gathering, or grand celebration? Contact our palace concierge desk today.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info & Map -->
+                    <div class="contact-info-panel scroll-reveal">
+                        <h3 class="contact-info-title">Palace Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-text">
+                                    <p class="contact-label">Royal Concierge Line</p>
+                                    <a href="tel:+911800555019" class="contact-link">+91 (1800) 555-019</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-text">
+                                    <p class="contact-label">Palace Inquiries</p>
+                                    <a href="mailto:concierge@royalstaypalace.com" class="contact-link">concierge@royalstaypalace.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-text">
+                                    <p class="contact-label">Palace Address</p>
+                                    <p class="contact-address">777 Maharaja Palace Road, Royal Lakes District, Udaipur, Rajasthan - 313001</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Embedded Map Placeholder styled as a luxury brass parchment map -->
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <div class="map-overlay-content">
+                                    <i class="fa-solid fa-map-location-dot map-icon"></i>
+                                    <h4 class="map-title">Royal Stay Palace</h4>
+                                    <p class="map-desc">Lake Pichola, Udaipur, Rajasthan</p>
+                                    <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-gold btn-xs mt-3"><i class="fa-solid fa-route"></i> Directions to Palace</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel scroll-reveal">
+                        <h3 class="contact-info-title">Send a Request</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="Rajesh Kumar">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" required placeholder="rajesh@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Purpose / Chamber Booking</label>
+                                <input type="text" id="subject" required placeholder="Heritage Suite Booking / Shahi Feast Inquiry">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Details of Request</label>
+                                <textarea id="message" rows="5" required placeholder="Please let us know of any dietary requirements, arrival requests, or special arrangements..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-gold btn-full">Submit Royal Request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo footer-logo">
+                    <div class="logo-icon-box">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <div class="logo-text-box">
+                        <span class="logo-main">ROYAL STAY</span>
+                        <span class="logo-sub">PALACE HOTEL</span>
+                    </div>
+                </a>
+                <p class="footer-desc">
+                    Experience the height of Indian palace luxury, devoted heritage hospitality, and tranquil Ayurvedic rejuvenation. We welcome you to our palace.
+                </p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://tripadvisor.com" target="_blank" rel="noopener" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-title">Palace Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Heritage</a></li>
+                    <li><a href="#experiences">Experiences</a></li>
+                    <li><a href="#rooms">Royal Chambers</a></li>
+                    <li><a href="#gallery">Palace Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Room Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-title">Chambers</h4>
+                <ul class="footer-links">
+                    <li><a href="#rooms">Deluxe Chamber</a></li>
+                    <li><a href="#rooms">Heritage Suite</a></li>
+                    <li><a href="#rooms">Maharani Suite</a></li>
+                    <li><a href="#amenities">Palace Services</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact/Location Links -->
+            <div class="footer-col">
+                <h4 class="footer-title">Inquiries</h4>
+                <ul class="footer-info">
+                    <li><i class="fa-solid fa-location-dot"></i> Lake Pichola, Udaipur, RJ</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 (1800) 555-019</li>
+                    <li><i class="fa-solid fa-envelope"></i> concierge@royalstaypalace.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Arrival: 2:00 PM</li>
+                    <li><i class="fa-solid fa-clock"></i> Departure: 12:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Bottom Footer Bar -->
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p class="copyright">&copy; 2026 Royal Stay Palace Hotel. All Rights Reserved. Designed with Heritage & Devotion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button (Indian Support Line) -->
+    <a href="https://wa.me/911800555019?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20booking%20a%20chamber%20at%20Royal%20Stay%20Palace%20Hotel." 
+       class="whatsapp-float-btn" 
+       target="_blank" 
+       rel="noopener" 
+       aria-label="Connect with Royal Concierge on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="tooltip-text">Chat with Concierge</span>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption">
+                <h4 id="lightboxCaptionTitle"></h4>
+                <p id="lightboxCaptionDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
